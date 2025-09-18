@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SuperSyntax - Advanced System Diagnostics</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <i class="fas fa-bolt"></i>
+          <h1>SuperSyntax</h1>
+        </div>
+        <nav>
+          <a href="#features">Features</a>
+          <a href="#download">Download</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <h1>Advanced System <span>Diagnostics</span></h1>
+        <p>
+          SuperSyntax scans your system for vulnerabilities, performance issues,
+          and hidden threats.
+        </p>
+        <button onclick="startDownload()" class="download-btn">
+          <i class="fas fa-download"></i>
+          Download Now (Free)
+        </button>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Powerful Diagnostic Features</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Security Scan</h3>
+            <p>
+              Detect malware, viruses, and security vulnerabilities in
+              real-time.
+            </p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-microchip"></i>
+            <h3>Hardware Diagnostics</h3>
+            <p>
+              Comprehensive hardware analysis including CPU, GPU, RAM, and
+              storage.
+            </p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-tachometer-alt"></i>
+            <h3>Performance Analysis</h3>
+            <p>Real-time performance monitoring with detailed insights.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="download">
+      <div class="container">
+        <h2>Get SuperSyntax Today</h2>
+        <div class="download-box">
+          <div class="download-info">
+            <h3>SuperSyntax v2.1.0</h3>
+            <p>Latest version with enhanced security features</p>
+          </div>
+          <button onclick="startDownload()" class="download-btn">
+            <i class="fas fa-download"></i>
+            Download Now
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div id="downloadModal" class="modal">
+      <div class="modal-content">
+        <i class="fas fa-download"></i>
+        <h3>Get SuperSyntax</h3>
+        <p>
+          To download SuperSyntax, you need to complete a quick verification
+          step.
+        </p>
+        <button onclick="redirectToLinkvertise()">Verify & Download</button>
+        <button onclick="closeModal()">Cancel</button>
+      </div>
+    </div>
+
+    <script>
+      function startDownload() {
+        document.getElementById("downloadModal").style.display = "flex";
+      }
+
+      function closeModal() {
+        document.getElementById("downloadModal").style.display = "none";
+      }
+
+      function redirectToLinkvertise() {
+        window.open("https://linkvertise.com/your-link", "_blank");
+        setTimeout(() => {
+          alert(
+            "Thank you for verification! The download will start automatically."
+          );
+          window.location.href = "/download/supersyntax.exe";
+        }, 3000);
+      }
+    </script>
+  </body>
+</html>
